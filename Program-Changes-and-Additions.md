@@ -32,3 +32,6 @@ Using 'edit' to edit existing files will give you blue text in the edit window. 
 
 ###'logout'
 'logout' is used to log the current user out of the system, returns the system to the primary login screen, and disables autoru programs.
+
+###'passwd'
+'passwd' allows users to change their passwords. It is UI driven and a near exact replica of *nix 'passwd'.
