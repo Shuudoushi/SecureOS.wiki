@@ -10,7 +10,7 @@ There are various programs and scripts that have been modified or removed from w
 'df' now list time, date, and RAM usage, and supports a '-p' option to show power in the network. Power is shown by default for robots and tablets.
 
 ###Rebooting and shutting down
-The 'reboot' command has been removed and aliased to 'shutdown -r'. Shutdown also supports a timed shutdown and reboot, measured in minutes unless '-s' option is used. Valid options are '-r' for reboot, and '-s' for seconds (a SecureOS touch). The argument 'now' can also be passed to 'shutdown' to shutdown or reboot the system immediately. Rebooting or shutting down does **not** require super rights (i.e. 'sudo'). Syntax is `shutdown [-rs] <time or now> [message]`.
+The 'reboot' command has been removed and aliased to 'shutdown -r'. Shutdown also supports a timed shutdown and reboot, measured in minutes unless '-s' option is used. Valid options are '-r' for reboot, and '-s' for seconds (a SecureOS touch). The argument 'now' can also be passed to 'shutdown' to shutdown or reboot the system immediately. Rebooting or shutting down does **not** require super rights (i.e. 'sudo') at this time. Syntax is `shutdown [-rs] <time or now> [message]`.
 
 ###'adduser'
 At this time, 'adduser' is kept separate from 'useradd', but may be combined in the future. 'adduser' supports command line arguments and a 'UI'. To access the UI, just pass the command 'sudo adduser'. The command line syntax is `sudo adduser <username> <password> [true/false]`, the third argument is for super rights and is optional (default is false).
@@ -31,7 +31,7 @@ At this time, 'deluser' is kept separate from, 'userdel', but may be combined in
 Using 'edit' to edit existing files will give you blue text in the edit window. (This was meant as a test for adding syntax highlighting, but I liked it, so I kept it like that :P)
 
 ###'logout'
-'logout' is used to log the current user out of the system, returns the system to the primary login screen, and disables autoru programs.
+'logout' is used to log the current user out of the system, returns the system to the primary login screen, and disables autorun programs.
 
 ###'passwd'
 'passwd' allows users to change their passwords. It is UI driven and a near exact replica of *nix 'passwd'.
